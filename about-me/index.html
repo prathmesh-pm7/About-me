@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<HTML>
+<html lang="en">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>
             About me
         </title>
@@ -14,7 +16,10 @@
             }
             .Header{
                 display: flex;
-                gap: 837px;
+                gap: 24px;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
                 margin: 0px;
                 padding: 25px 25px;
                 background: linear-gradient(
@@ -35,7 +40,9 @@
             }
             .cards{
                 display: flex;
-                gap: 50px;
+                gap: 24px;
+                flex-wrap: wrap;
+                padding: 0 20px 24px;
                 justify-content: center;
                 margin-top: 50px;
             }
@@ -157,6 +164,20 @@
             .learning{
                 font-size: 20px;
             }
+            @media (max-width: 600px) {
+                .Header { padding: 20px; }
+                .Heading { font-size: 28px; }
+                .Contact { font-size: 16px; overflow-wrap: anywhere; }
+                .cards { margin-top: 24px; padding: 0 16px 24px; }
+                .Skills, .Hobbies, .Myself, .my-name {
+                    box-sizing: border-box;
+                    width: 100%;
+                    max-width: 360px;
+                    height: auto;
+                    min-height: 260px;
+                }
+                .image-me { display: block; margin: 0 auto 12px; }
+            }
         </style>
     </head>
     <body>
@@ -173,7 +194,7 @@
         </div>
         <div class="cards">
             <div class="my-name">
-                <img src="images\WIN_20260611_22_40_39_Pro.jpg" class="image-me">
+                <img src="images/WIN_20260611_22_40_39_Pro.jpg" alt="Portrait of Prathmesh" class="image-me">
                 <p class="name">
                     Prathmesh Masurkar
                 </p>
@@ -225,4 +246,4 @@
             </div>
         </div>
     </body>
-</HTML>
+</html>
