@@ -1,249 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>
-            About me
-        </title>
-        <style>
-            html{
-                font-family: Arial;
-            }
-            body{
-                margin: 0px;
-                background-color: rgba(255, 255, 85, 0.178);
-            }
-            .Header{
-                display: flex;
-                gap: 24px;
-                justify-content: space-between;
-                align-items: center;
-                flex-wrap: wrap;
-                margin: 0px;
-                padding: 25px 25px;
-                background: linear-gradient(
-                200deg,
-                rgba(255, 255, 0, 0.568), 
-                rgba(255, 177, 61, 0.815)
-                );
-                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-            }
-            .Contact{
-                font-size: 20px;
-            }
-            .Heading{
-                align-items: center;
-                justify-content: center;
-                font-size: 35px;
-                font-weight: bold;
-            }
-            .cards{
-                display: flex;
-                gap: 24px;
-                flex-wrap: wrap;
-                padding: 0 20px 24px;
-                justify-content: center;
-                margin-top: 50px;
-            }
-            .Skills{
-                display: inline-block;
-                padding: 20px;
-                background: linear-gradient(
-                45deg,
-                rgba(255, 255, 0, 0.336), 
-                rgba(255, 177, 61, 0.815)
-                );
-                border-radius: 30px;
-                width:300px;
-                height:300px;
-            }
-            .Skills:hover{
-                transform: translateY(-6px);
-                transition: 0.3s;
-            }
-            .skills-heading{
-                text-align: center;
-                font-weight: bold;
-                font-size: 40px;
-                margin: 0px;
-            }
-            .skills-point{
-                padding-left: 35px;
-                font-size: 25px;
-            }
-            .Hobbies{
-                display: inline-block;
-                padding: 20px;
-                background: linear-gradient(
-                45deg,
-                rgba(255, 255, 0, 0.336), 
-                rgba(255, 177, 61, 0.815)
-                );
-                border-radius: 30px;
-                width:300px;
-                height:300px;
-            }
-            .Hobbies:hover{
-                transform: translateY(-6px);
-                transition: 0.3s;
-            }
-            .hobbies-heading{
-                text-align: center;
-                font-weight: bold;
-                font-size: 40px;
-                margin: 0px;
-            }
-            .hobbies-point{
-                padding-left: 35px;
-                font-size: 25px;
-            }
-            .github{
-                color:black;
-
-            }
-            .Myself{
-                display: inline-block;
-                padding: 20px;
-                background: linear-gradient(
-                45deg,
-                rgba(255, 255, 0, 0.336), 
-                rgba(255, 177, 61, 0.815)
-                );
-                border-radius: 30px;
-                width:300px;
-                height:300px;
-            }
-            .Myself:hover{
-                transform: translateY(-6px);
-                transition: 0.3s;
-            }
-            .me-heading{
-                text-align: center;
-                font-weight: bold;
-                font-size: 30px;
-                margin: 0px;
-            }
-            .me-point{
-                padding: 10px;
-                font-size: 20px;
-            }
-            .image-me{
-                width: 140px;
-                border-radius: 400px;
-                margin-left: 40px;
-                margin-right: 40px;
-            }
-            .my-name{
-                display: inline-block;
-                padding: 20px;
-                background: linear-gradient(
-                45deg,
-                rgba(255, 255, 0, 0.336), 
-                rgba(255, 177, 61, 0.815)
-                );
-                border-radius: 30px;
-                height:300px;  
-            }
-            .my-name:hover{
-                transform: translateY(-6px);
-                transition: 0.3s;
-            }
-            .name{
-                text-align: center;
-                font-weight: bold;
-                font-size: 20px;
-                margin: 0px;
-            }
-            .work{
-                text-align: center;
-                line-height: 0.8cm;
-                margin: 0px;
-                color:rgba(0, 0, 0, 0.507);
-            }
-            .learning{
-                font-size: 20px;
-            }
-            @media (max-width: 600px) {
-                .Header { padding: 20px; }
-                .Heading { font-size: 28px; }
-                .Contact { font-size: 16px; overflow-wrap: anywhere; }
-                .cards { margin-top: 24px; padding: 0 16px 24px; }
-                .Skills, .Hobbies, .Myself, .my-name {
-                    box-sizing: border-box;
-                    width: 100%;
-                    max-width: 360px;
-                    height: auto;
-                    min-height: 260px;
-                }
-                .image-me { display: block; margin: 0 auto 12px; }
-            }
-        </style>
-    </head>
-    <body>
-        <div class="Header">
-            <p class="Heading">
-                Hi, I'am Prathmesh
-            </p>
-            <p class="Contact">
-                Contact:-9136473229<br>
-                Email:-prathmeshmasurkar07@gmail.com<br>
-                Github:-<a href="https://github.com/prathmesh-pm7/" class ="github">
-            prathmesh-pm7</a>
-            </p>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prathmesh Masurkar — Computer Engineering student building full-stack apps, browser experiences and practical software.">
+  <meta name="theme-color" content="#f5f2e9">
+  <title>Prathmesh Masurkar — Developer Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#home" aria-label="Prathmesh Masurkar home"><span>pm<span class="mark-dot">.</span></span><small>Portfolio / 2026</small></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact" class="nav-contact">Contact ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Computer Engineering student <span class="slash">/</span> Mumbai, India</p>
+        <p class="hero-name">Hi, I'm Prathmesh Masurkar.</p>
+        <h1 id="hero-title">Learning by<br><em>building.</em></h1>
+        <p class="hero-lead">I like turning practical problems into software. Right now I'm exploring full-stack development, APIs, databases and the little details that make a product work.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">See my projects <span aria-hidden="true">↘</span></a><a class="button outline" href="https://github.com/prathmesh-pm7" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+      </div>
+      <aside class="identity" aria-label="About me">
+        <div class="identity-frame">
+          <span class="identity-corner">PM / 01</span>
+          <img class="portrait" src="images/WIN_20260611_22_40_39_Pro.jpg" alt="Portrait of Prathmesh Masurkar" width="280" height="280" fetchpriority="high">
+          <div class="identity-caption"><strong>Prathmesh<br>Masurkar</strong><span>Student · Developer</span></div>
         </div>
-        <div class="cards">
-            <div class="my-name">
-                <img src="images/WIN_20260611_22_40_39_Pro.jpg" alt="Portrait of Prathmesh" class="image-me">
-                <p class="name">
-                    Prathmesh Masurkar
-                </p>
-                <p class="work">
-                    Aspiring Frontend Developer
-                </p>
-                <p class="learning">
-                    Learning HTML, CSS,<br> JavaScript, and building <br>projects every day.
-                </p>
-            </div>
-            <div class="Myself">
-                <p class="me-heading">
-                    Aspiring Frontend Developer
-                </p>
-                <p class="me-point">
-                    Hi, I'm Prathmesh. I'm currently learning web development and<br> building projects using HTML, CSS, and JavaScript I enjoy<br> creating websites and improving my coding skills every day.
-                </p>
-            </div>
-            <div class="Skills">
-                <p class="skills-heading">
-                    Skills
-                </p>
-                <ul class="skills-point">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>Python</li>
-                    <li>Git</li>
-                </ul>
-            </div>
-            <div class="Hobbies">
-                <p class="hobbies-heading">
-                    Hobbies
-                </p>
-                <ul class="hobbies-point">
-                    <li>
-                        Learning new Programming Languages
-                    </li>
-                    <li>
-                        Learning about AI and Computers
-                    </li>
-                    <li>
-                        Sports
-                    </li>
-                    <li>
-                        Listening to Music
-                    </li>
-                </ul>
-            </div>
+        <div class="identity-note"><span>Currently</span><p>Semester 4 · Diploma in Computer Engineering</p></div>
+      </aside>
+    </section>
+    <div class="rule wrap"></div>
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <div><p class="eyebrow section-index">01 / SELECTED WORK</p><h2 id="work-title">Things I've built.</h2></div>
+        <p>Real projects with live demos, from a full-stack workspace to small experiments in the browser.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project featured">
+          <a class="project-image" href="https://task-manager-web-psi.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/task-manager-preview.jpg" alt="Task Manager live sign-in screen" width="946" height="650" loading="lazy"><span class="image-label">Live sign-in screen</span></a>
+          <div class="project-body">
+            <div class="project-kind"><span>01 / FULL-STACK</span><span class="live">● LIVE</span></div>
+            <h3>Task Manager</h3><p>A workspace for projects and tasks, with user accounts, a Kanban board, priority filters and persistent data.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>SQLite / libSQL</li></ul>
+            <div class="project-actions"><a href="https://task-manager-web-psi.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/prathmesh-pm7/task-manager" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-image" href="https://rock-paper-scissor-game-self-delta.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/rock-paper-scissors-preview.jpg" alt="Rock Paper Scissors game during a round" width="946" height="650" loading="lazy"><span class="image-label">Browser gameplay</span></a>
+          <div class="project-body">
+            <div class="project-kind"><span>02 / WEB GAME</span><span class="live">● LIVE</span></div>
+            <h3>Rock Paper Scissors</h3><p>A classic game against the computer, with persistent scores and randomized moves.</p>
+            <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="project-actions"><a href="https://rock-paper-scissor-game-self-delta.vercel.app/" target="_blank" rel="noopener noreferrer">Play game ↗</a><a href="https://github.com/prathmesh-pm7/rock-paper-scissor-game" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-image" href="https://profile-card-hazel-omega.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/profile-card-preview.jpg" alt="Profile Card live website with a vertical identification-card layout" width="946" height="650" loading="lazy"><span class="image-label">Digital visiting card</span></a>
+          <div class="project-body">
+            <div class="project-kind"><span>03 / FRONTEND</span><span class="live">● LIVE</span></div>
+            <h3>Profile Card</h3><p>A minimal, responsive digital profile inspired by the layout and typography of an ID card.</p>
+            <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li></ul>
+            <div class="project-actions"><a href="https://profile-card-hazel-omega.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/prathmesh-pm7/profile-card" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+          </div>
+        </article>
+      </div>
+      <a class="text-link all-work" href="https://github.com/prathmesh-pm7?tab=repositories" target="_blank" rel="noopener noreferrer">Explore all my GitHub repositories ↗</a>
+    </section>
+    <section class="skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap section skills-layout">
+        <div class="skills-intro">
+          <p class="eyebrow section-index">02 / TOOLBOX</p><h2 id="skills-title">Tools I work with.</h2>
+          <p>I learn new technologies by using them in small, hands-on projects.</p>
+          <div class="learning-note"><span class="status-dot"></span><div><strong>Currently exploring</strong><p>Backend systems, REST APIs, authentication and computer vision.</p></div></div>
         </div>
-    </body>
+        <div class="skill-table">
+          <div class="skill-row"><h3><span>01</span> Programming</h3><p>Python · JavaScript · C · C++ · Java · SQL</p></div>
+          <div class="skill-row"><h3><span>02</span> Web development</h3><p>HTML · CSS · React · Vite · Node.js · Express · Django</p></div>
+          <div class="skill-row"><h3><span>03</span> Data &amp; libraries</h3><p>SQLite · Prisma · NumPy · OpenCV</p></div>
+          <div class="skill-row"><h3><span>04</span> Developer tools</h3><p>Git · GitHub · VS Code · PowerShell · Vercel · Azure Functions</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="education" aria-labelledby="edu-title">
+      <div class="section-head"><div><p class="eyebrow section-index">03 / LEARNING JOURNEY</p><h2 id="edu-title">Education &amp; certificates.</h2></div><p>Formal study, practical coursework and learning outside the classroom.</p></div>
+      <div class="education-grid">
+        <article class="edu-card"><span class="edu-type">DIPLOMA · EXPECTED 2028</span><h3>Computer Engineering</h3><p class="institution">Vidyavardhini's Bhausaheb Vartak Polytechnic</p><p>Currently in Semester 4, developing a foundation in programming, databases, networking and software engineering.</p></article>
+        <article class="edu-card"><span class="edu-type">CERTIFICATES</span><div class="certificate"><strong>Cloud Computing Workshop</strong><span>Techfest, IIT Bombay</span></div><div class="certificate"><strong>Python</strong><span>Tutedude</span></div></article>
+      </div>
+      <div class="resume-panel" id="resume"><div><p class="eyebrow">RÉSUMÉ / PROFILE</p><h3>A clean, printable overview.</h3><p>Save this portfolio's project, skill and education highlights as a PDF.</p></div><button class="button outline" id="print-resume" type="button">Print / Save as PDF <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-layout">
+        <div><p class="eyebrow section-index">04 / GET IN TOUCH</p><h2 id="contact-title">Let's build<br>something<span class="mark-dot">.</span></h2><p>Interested in software development opportunities, internships and collaborative projects.</p></div>
+        <address class="contact-links"><a href="mailto:prathmeshmasurkar07@gmail.com"><span>Email</span><strong>prathmeshmasurkar07@gmail.com</strong><span aria-hidden="true">↗</span></a><a href="tel:+919136473229"><span>Phone</span><strong>+91 9136473229</strong><span aria-hidden="true">↗</span></a><a href="https://github.com/prathmesh-pm7" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>prathmesh-pm7</strong><span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/prathmesh-masurkar-523b43322/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Prathmesh Masurkar</strong><span aria-hidden="true">↗</span></a></address>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>© 2026 Prathmesh Masurkar</span><span>Built with HTML, CSS &amp; JavaScript.</span><a href="#home">Back to top ↑</a></div></footer>
+</body>
 </html>
