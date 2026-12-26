@@ -18,3 +18,6 @@ A simple personal portfolio website built using HTML and CSS.
 ## Purpose
 
 This project is part of my web development learning journey and helps me practice building clean, structured, and visually appealing webpages.
+
+## View
+https://about-me-two-henna.vercel.app/
