@@ -2,7 +2,7 @@
 
 [Visit my portfolio](https://about-me-two-henna.vercel.app/) · [Browse my projects](https://about-me-two-henna.vercel.app/#work) · [View my GitHub profile](https://github.com/prathmesh-pm7)
 
-I built this site to give each project two entry points. You can try the web apps in a browser or follow the source links to see how they work. The Windows assistant has a local setup guide.
+I built this site to give projects useful entry points. Try the live web apps or follow the public source links to see how they work. Shelf's source is private, and the Windows assistant has a local setup guide.
 
 ## Project gallery
 
@@ -13,6 +13,8 @@ I built this site to give each project two entry points. You can try the web app
 | [![Rock Paper Scissors game](about-me/images/rock-paper-scissors-preview.jpg)](https://github.com/prathmesh-pm7/rock-paper-scissor-game) | [![Digital visiting card](about-me/images/profile-card-preview.jpg)](https://github.com/prathmesh-pm7/profile-card) |
 
 Select a title to open the app or a screenshot to read its code.
+
+**[Shelf](https://shelfbyprathmesh.vercel.app/)** — Mobile-first cloud inventory for small businesses, with a photo catalogue, custom fields, multiple businesses, team invitations, administrative controls and exports. Sign-in required; source repository is private.
 
 ## One page, two layouts
 

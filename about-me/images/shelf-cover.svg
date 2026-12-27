@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="title desc">
+<title id="title">Shelf</title><desc id="desc">Brand illustration for an inventory management app.</desc>
+<rect width="760" height="500" fill="#163d32"/>
+<rect x="26" y="26" width="708" height="448" fill="#fafaf7" rx="12"/>
+<g transform="translate(61 90) scale(1.28)" fill="#163d32"><path d="M39 3H11L2 11v10l8 5h20v4H2v7h28l8-7V20l-8-5H10v-5h29z"/><path fill="none" stroke="#163d32" stroke-width="3" d="M16 9v8m5-8v8m3-8 3 8"/></g>
+<text x="58" y="234" font-family="system-ui,Arial,sans-serif" font-size="107" letter-spacing="-6" font-weight="750" fill="#163d32">Shelf</text>
+<text x="65" y="281" font-family="system-ui,Arial,sans-serif" font-size="24" font-weight="600" fill="#506359">Inventory for small businesses</text>
+<path d="M65 311h298" stroke="#bbcabe" stroke-width="2"/>
+<text x="65" y="347" font-family="system-ui,Arial,sans-serif" font-size="20" fill="#506359">Catalogue · Stock · Team</text>
+<g transform="translate(466 89)">
+<rect x="0" y="0" width="223" height="323" rx="22" fill="#e6eee8"/>
+<g stroke="#6e8c78" stroke-width="3" fill="#f9f9f4">
+<rect x="24" y="45" width="82" height="74" rx="8"/><rect x="115" y="26" width="83" height="93" rx="8"/>
+<rect x="24" y="159" width="65" height="69" rx="8"/><rect x="99" y="146" width="99" height="82" rx="8"/>
+</g>
+<path stroke="#92aa99" stroke-width="3" d="M65 45v30m91-49v34M56 159v23m92-36v31"/>
+<g stroke="#163d32" stroke-width="8" stroke-linecap="round"><path d="M17 126H206M17 235H206"/></g>
+<path d="M31 270h116" stroke="#8ea89b" stroke-width="4" stroke-linecap="round"/><path d="M31 285h77" stroke="#a7bcaf" stroke-width="4" stroke-linecap="round"/>
+</g>
+</svg>
