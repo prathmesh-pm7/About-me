@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "irisbyprathmesh.vercel.app"
+        }
+      ],
+      "destination": "https://github.com/prathmesh-pm7/iris#run-on-windows",
+      "permanent": false
+    }
+  ]
+}

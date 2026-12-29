@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Prathmesh Masurkar — Computer Engineering student building full-stack apps, browser experiences and practical software.">
+  <meta name="description" content="Prathmesh Masurkar’s developer portfolio. Explore live projects, source code and a printable résumé.">
+  <meta property="og:title" content="Prathmesh.dev · Prathmesh Masurkar">
+  <meta property="og:description" content="Explore my web apps, college bot and Windows assistant.">
+  <meta property="og:url" content="https://prathmesh-pm7.vercel.app/">
+  <meta property="og:type" content="website">
   <meta name="theme-color" content="#f5f2e9">
+  <link rel="canonical" href="https://prathmesh-pm7.vercel.app/">
   <title>Prathmesh.dev · Prathmesh Masurkar</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -26,7 +31,7 @@
         <p class="eyebrow"> Computer Engineering student <span class="slash">/</span> Mumbai, India</p>
         <p class="hero-name">Hi, I'm Prathmesh Masurkar.</p>
         <h1 id="hero-title">Learning by<br>building.</h1>
-        <p class="hero-lead">I like turning practical problems into software. Right now I'm exploring full-stack development, APIs, databases and the little details that make a product work.</p>
+        <p class="hero-lead">I build web apps and Windows tools in Mumbai. My projects start with everyday questions, from “What’s my next lecture?” to “Which products are running low?”</p>
         <div class="hero-actions"><a class="button primary" href="#work">See my projects <span aria-hidden="true">↘</span></a><a class="button outline" href="https://github.com/prathmesh-pm7" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
       </div>
       <aside class="identity" aria-label="About me">
@@ -41,63 +46,76 @@
     <section class="wrap section" id="work" aria-labelledby="work-title">
       <div class="section-head">
         <div><p class="eyebrow section-index">SELECTED WORK</p><h2 id="work-title">Things I've built.</h2></div>
-        <p>Try my web apps or explore Iris, my Windows assistant. I also built Campus, a college bot that answers questions about lectures, assignments and notices.</p>
+        <p>Explore six browser apps and Iris, my Windows assistant. Each project includes a live link or a setup guide.</p>
       </div>
       <div class="projects-grid">
+        <article class="project campus">
+          <a class="project-image campus-preview" href="https://campusbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ask Campus about your timetable">
+            <span class="campus-label">CAMPUS / COLLEGE BOT</span>
+            <span class="campus-question">What’s my next lecture?</span>
+            <span class="campus-answer">Check my timetable ↗</span>
+          </a>
+          <div class="project-body">
+            <div class="project-kind"><span>COLLEGE BOT</span><span class="live">LIVE</span></div>
+            <h3>Campus</h3><p>Ask about your next lecture, check assignment deadlines and save notices from chat. Timetable questions work offline once you’ve set up your schedule.</p>
+            <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Supabase</li><li>Service workers</li></ul>
+            <div class="project-actions"><a href="https://campusbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer">Ask Campus ↗</a><span>Private source</span></div>
+          </div>
+        </article>
         <article class="project">
           <a class="project-image" href="https://shelfbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/shelf-cover.svg" alt="Shelf brand illustration with stacked inventory boxes" width="760" height="500" loading="lazy"><span class="image-label">Inventory app · sign-in required</span></a>
           <div class="project-body">
             <div class="project-kind"><span>FULL-STACK</span><span class="live">LIVE</span></div>
-            <h3>Shelf</h3><p>A mobile-first inventory workspace for small businesses, with a photo-based product catalogue, custom inventory fields, cloud stock management, business switching, team invitations, protected administration and data exports.</p>
+            <h3>Shelf</h3><p>Photograph products, track stock and invite teammates. Switch between businesses without mixing their catalogues.</p>
             <ul class="tags" aria-label="Technologies"><li>React</li><li>Vite</li><li>Supabase</li><li>PostgreSQL</li></ul>
-            <div class="project-actions"><a href="https://shelfbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer">Live app ↗</a><span>Private source</span></div>
+            <div class="project-actions"><a href="https://shelfbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer">Open Shelf ↗</a><span>Private source</span></div>
           </div>
         </article>
         <article class="project featured">
-          <a class="project-image" href="https://task-manager-web-psi.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/task-manager-preview.jpg" alt="Frosted Light Plan dashboard showing sample project tasks" width="1363" height="936" loading="lazy"><span class="image-label">Live dashboard · sample tasks</span></a>
+          <a class="project-image" href="https://planbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/task-manager-preview.jpg" alt="Frosted Light Plan dashboard showing sample project tasks" width="1363" height="936" loading="lazy"><span class="image-label">Live dashboard · sample tasks</span></a>
           <div class="project-body">
             <div class="project-kind"><span>FULL-STACK</span><span class="live">LIVE</span></div>
-            <h3>Plan</h3><p>A personal productivity workspace with Today and Upcoming views, a drag-and-drop Kanban board, optimistic updates, secure sign-in and persistent data.</p>
+            <h3>Plan</h3><p>Capture a task in the inbox, give it a due date and move it across a project board. If a save fails, the board restores the previous state.</p>
             <ul class="tags" aria-label="Technologies"><li>React</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>SQLite / libSQL</li></ul>
-            <div class="project-actions"><a href="https://task-manager-web-psi.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/prathmesh-pm7/plan" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+            <div class="project-actions"><a href="https://planbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer">Open Plan ↗</a><a href="https://github.com/prathmesh-pm7/plan" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
           </div>
         </article>
         <article class="project">
-          <a class="project-image" href="https://rock-paper-scissor-game-self-delta.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/rock-paper-scissors-preview.jpg" alt="Current RPS game in dark mode during a round" width="1348" height="926" loading="lazy"><span class="image-label">Browser gameplay</span></a>
+          <a class="project-image" href="https://rpsbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/rock-paper-scissors-preview.jpg" alt="Current RPS game in dark mode during a round" width="1348" height="926" loading="lazy"><span class="image-label">Browser gameplay</span></a>
           <div class="project-body">
             <div class="project-kind"><span>WEB GAME</span><span class="live">LIVE</span></div>
-            <h3>RPS</h3><p>A rock, paper, scissors game with three match modes, lifetime stats, streaks, recent rounds, keyboard shortcuts and light/dark themes.</p>
+            <h3>RPS</h3><p>Challenge the computer to a best-of-three or best-of-five match. Play with the keyboard and see how your streak changes.</p>
             <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <div class="project-actions"><a href="https://rock-paper-scissor-game-self-delta.vercel.app/" target="_blank" rel="noopener noreferrer">Play game ↗</a><a href="https://github.com/prathmesh-pm7/rps" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+            <div class="project-actions"><a href="https://rpsbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer">Play RPS ↗</a><a href="https://github.com/prathmesh-pm7/rps" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
           </div>
         </article>
         <article class="project">
-          <a class="project-image" href="https://profile-card-hazel-omega.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/profile-card-preview.jpg" alt="Current digital visiting card with contact actions and portfolio QR code" width="1363" height="936" loading="lazy"><span class="image-label">Digital visiting card</span></a>
+          <a class="project-image" href="https://prathmesh-id.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/profile-card-preview.jpg" alt="Current digital visiting card with contact actions and portfolio QR code" width="1363" height="936" loading="lazy"><span class="image-label">Digital visiting card</span></a>
           <div class="project-body">
             <div class="project-kind"><span>FRONTEND</span><span class="live">LIVE</span></div>
-            <h3>Prathmesh.id</h3><p>A responsive digital visiting card with a scannable portfolio QR code, downloadable contact file and social links.</p>
+            <h3>Prathmesh.id</h3><p>Save my contact details as a vCard or scan the QR code to open this portfolio on another device.</p>
             <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li></ul>
-            <div class="project-actions"><a href="https://profile-card-hazel-omega.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/prathmesh-pm7/prathmesh.id" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+            <div class="project-actions"><a href="https://prathmesh-id.vercel.app/" target="_blank" rel="noopener noreferrer">Open Prathmesh.id ↗</a><a href="https://github.com/prathmesh-pm7/prathmesh.id" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
           </div>
         </article>
         <article class="project">
-          <a class="project-image" href="https://school-manager-two-kohl.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/school-manager-preview.jpg" alt="School overview showing fictional student-linked book loans and overdue tracking" width="1363" height="936" loading="lazy"><span class="image-label">Browser demo · sample records</span></a>
+          <a class="project-image" href="https://schoolbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="images/school-manager-preview.jpg" alt="School overview showing fictional student-linked book loans and overdue tracking" width="1363" height="936" loading="lazy"><span class="image-label">Browser demo · sample records</span></a>
           <div class="project-body">
             <div class="project-kind"><span>C++ / WEB</span><span class="live">LIVE DEMO</span></div>
-            <h3>School</h3><p>School administration with a student directory, library catalog, linked book loans, due dates and overdue tracking. The browser demo uses local storage; native C++ programs retain file-backed records.</p>
+            <h3>School</h3><p>Issue a library book to a student, track its due date and record its return. The repository also includes my original C++ console programs.</p>
             <ul class="tags" aria-label="Technologies"><li>C++17</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <div class="project-actions"><a href="https://school-manager-two-kohl.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/prathmesh-pm7/school" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+            <div class="project-actions"><a href="https://schoolbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer">Open School ↗</a><a href="https://github.com/prathmesh-pm7/school" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
           </div>
         </article>
         <article class="project">
-          <a class="project-image desktop-preview" href="https://github.com/prathmesh-pm7/iris" target="_blank" rel="noopener noreferrer" aria-label="View Iris source and setup guide">
-            <div class="desktop-preview-copy"><span>PYTHON / WINDOWS</span><strong>Iris</strong><span>Local automation · v0.1</span></div><span class="image-label">Local Windows app</span>
+          <a class="project-image desktop-preview" href="https://irisbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the Iris setup guide">
+            <div class="desktop-preview-copy"><span>PYTHON / WINDOWS</span><strong>Iris</strong><span>Windows command bar</span></div><span class="image-label">Local Windows app</span>
           </a>
           <div class="project-body">
             <div class="project-kind"><span>DESKTOP SOFTWARE</span><span class="live">GITHUB</span></div>
-            <h3>Iris</h3><p>A lightweight floating Windows assistant with offline commands, optional AI interpretation, approved app launches and carefully scoped file operations. Runs on the user's PC, not in the browser.</p>
+            <h3>Iris</h3><p>Press Ctrl+Alt+J to open a Windows command bar. Find files, launch apps and review proposed changes before they run.</p>
             <ul class="tags" aria-label="Technologies"><li>Python</li><li>Tkinter</li><li>Groq (optional)</li></ul>
-            <div class="project-actions"><a href="https://github.com/prathmesh-pm7/iris#run-on-windows" target="_blank" rel="noopener noreferrer">Setup guide ↗</a><a href="https://github.com/prathmesh-pm7/iris" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+            <div class="project-actions"><a href="https://irisbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer">Set up Iris ↗</a><a href="https://github.com/prathmesh-pm7/iris" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
           </div>
         </article>
       </div>
