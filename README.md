@@ -29,3 +29,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory about-me
 ```
 
 Visit [localhost:8000](http://localhost:8000/). No build step is required. After editing a project, check its demo link, screenshot and print preview.
+
+## Security and ownership
+
+This portfolio publishes intentionally public project and contact information, with no login, database, private records, or in-app editing. The live deployment uses an enforced content security policy, clickjacking and MIME-sniffing protection, restricted browser permissions and HTTPS transport. Site changes are made through the owner’s authenticated GitHub/Vercel workflow; public visitors do not need a Google account or an admin role.
