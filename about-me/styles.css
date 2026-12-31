@@ -70,3 +70,5 @@
 }
 @media(max-width:360px){.launcher-grid>a strong{font-size:14px}.launcher-grid>a span:nth-child(2){font-size:11px}.launcher-head{gap:6px}.hero-actions .button{padding-inline:8px}}
 @media print{.app-launcher{display:none!important}}
+
+.site-header nav a{min-width:44px;justify-content:center}
