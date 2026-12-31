@@ -2,7 +2,7 @@
 
 [Visit Prathmesh.dev](https://prathmesh-pm7.vercel.app/) · [Browse my projects](https://prathmesh-pm7.vercel.app/#work) · [View my GitHub profile](https://github.com/prathmesh-pm7)
 
-I built this site to give projects useful entry points. Try the live web apps or follow the public source links to see how they work. Iris has a Windows setup guide. Shelf and [Campus](https://campusbyprathmesh.vercel.app/), my college bot, have private repositories.
+I built this site to give projects useful entry points. The [app launcher](https://prathmesh-pm7.vercel.app/#apps) opens the six browser apps directly; it is especially useful as a home-screen shortcut on a phone. Try the live web apps or follow the public source links to see how they work. Iris has a Windows setup guide. Shelf and [Campus](https://campusbyprathmesh.vercel.app/), my college bot, have private repositories.
 
 ## Project gallery
 
