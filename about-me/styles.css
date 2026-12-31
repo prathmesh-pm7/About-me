@@ -72,3 +72,11 @@
 @media print{.app-launcher{display:none!important}}
 
 .site-header nav a{min-width:44px;justify-content:center}
+
+/* Stable shareable project anchors and an accessible compact index. */
+.project-index{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.project-index a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid currentColor;border-radius:4px;font-size:13px;text-decoration:none;color:inherit}
+.project-index a:hover,.project-index a:focus-visible{text-decoration:underline}
+.project[id]{scroll-margin-top:120px}
+.project:target{outline:2px solid currentColor;outline-offset:4px}
+@media print{.project-index{display:none!important}.project:target{outline:none}}

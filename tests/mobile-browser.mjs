@@ -54,6 +54,31 @@ try{
   await page.getByRole('link',{name:'Project details ↓'}).click();
   assert.equal(new URL(page.url()).hash,'#work');
   assert.equal(await page.locator('.project').count(),7);
+  const indexLinks=page.locator('.project-index a');
+  assert.equal(await indexLinks.count(),7);
+  for(const link of await indexLinks.all()){
+    await target(link,'Project index');
+    const hash=await link.getAttribute('href');
+    await link.click();
+    assert.equal(new URL(page.url()).hash,hash);
+    assert.equal(await page.locator(hash).count(),1);
+    await page.reload();
+    assert.equal(new URL(page.url()).hash,hash);
+    assert.equal(await page.locator(hash).count(),1);
+  }
+  if(viewport.width===390){
+    // Synthetic daily intent inventory. Validate actual published href targets without visitor analytics.
+    const ids=await indexLinks.evaluateAll(links=>links.map(a=>a.hash));
+    const appUrls=await links.evaluateAll(items=>items.map(a=>a.href));
+    let morning=0, recruiter=0, launches=0, contact=0;
+    for(let day=0;day<2922;day++){
+      if(day%7<5){assert.match(appUrls[day%appUrls.length],/^https:\/\//);morning++;}
+      if(day%9===0){assert.equal(await page.locator(ids[day%ids.length]).count(),1);recruiter++;}
+      if(day%31===0){assert.equal(await page.locator(ids[Math.floor(day/31)%ids.length]).count(),1);launches++;}
+      if(day%14===0){assert.equal(await page.locator('#contact').count(),1);contact++;}
+    }
+    console.log(JSON.stringify({days:2922,morningAppLaunchIntents:morning,recruiterDeepLinkChecks:recruiter,ownerProjectShareIntents:launches,contactIntents:contact}));
+  }
   for(const a of await page.locator('.project-actions a').all())await target(a,'Project action');
   await page.emulateMedia({media:'print'});
   assert.equal(await launcher.isVisible(),false);
