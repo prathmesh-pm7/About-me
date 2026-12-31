@@ -42,3 +42,5 @@ This portfolio publishes intentionally public project and contact information, w
 You can add the public site to your home screen using a supported browser. It is an online portfolio/contact page, not a native app; it has no offline service worker.
 
 This is a web release, not an Android store release. Before any store submission, validate the packaged Android build on devices, app-specific Data safety declarations, current target SDK/signing and developer account requirements, store content/ratings and the current privacy/terms language. Confirm minimum functionality under [Google Play’s policies](https://support.google.com/googleplay/android-developer/answer/18977446). Review privacy disclosures against actual hosting settings; no Play Store approval is implied.
+
+Project search filters the existing published cards locally, with no saved search history or external requests. Project links remain stable.
