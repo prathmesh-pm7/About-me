@@ -56,6 +56,17 @@ try{
   assert.equal(await page.locator('.project').count(),7);
   const indexLinks=page.locator('.project-index a');
   assert.equal(await indexLinks.count(),7);
+  const query=page.getByRole('searchbox',{name:'Find a project'});
+  await target(query,'Project query');
+  await query.fill('inventory');
+  assert(await page.locator('#project-shelf').isVisible());
+  assert.equal(await page.locator('#project-rps').isVisible(),false);
+  await query.fill('zzzzz');
+  assert(await page.getByText('No matching projects. Try a technology or a project name.').isVisible());
+  await query.fill('Python');
+  await indexLinks.first().click();
+  assert.equal(await query.inputValue(),'');
+  assert.equal(await page.locator('.project:visible').count(),7);
   for(const link of await indexLinks.all()){
     await target(link,'Project index');
     const hash=await link.getAttribute('href');

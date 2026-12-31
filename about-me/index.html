@@ -61,9 +61,11 @@
         <div><p class="eyebrow section-index">SELECTED WORK</p><h2 id="work-title">Things I've built.</h2></div>
         <p>Explore six browser apps and Iris, my Windows assistant. Each project includes a live link or a setup guide.</p>
       </div>
+      <div class="project-search" id="project-search" hidden><label for="project-query">Find a project</label><div><input id="project-query" type="search" placeholder="Try Python, calendar, or inventory" autocomplete="off"><button type="button" id="clear-query">Clear</button></div><p id="search-status" role="status" aria-live="polite"></p></div>
       <nav class="project-index" aria-label="Jump to a project">
         <a href="#project-campus">Campus</a><a href="#project-shelf">Shelf</a><a href="#project-plan">Plan</a><a href="#project-rps">RPS</a><a href="#project-contact-card">Prathmesh.id</a><a href="#project-school">School</a><a href="#project-iris">Iris</a>
       </nav>
+      <p id="no-projects" hidden>No matching projects. Try a technology or a project name.</p>
       <div class="projects-grid">
         <article class="project campus" id="project-campus" tabindex="-1">
           <a class="project-image campus-preview" href="https://campusbyprathmesh.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ask Campus about your timetable">
