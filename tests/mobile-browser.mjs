@@ -67,23 +67,24 @@ try{
     assert.equal(await page.locator(hash).count(),1);
   }
   if(viewport.width===390){
+    const days=process.env.REGRESSION_4Y==='1'?1461:2922;
     // Synthetic daily intent inventory. Validate actual published href targets without visitor analytics.
     const ids=await indexLinks.evaluateAll(links=>links.map(a=>a.hash));
     const appUrls=await links.evaluateAll(items=>items.map(a=>a.href));
     let morning=0, recruiter=0, launches=0, contact=0;
-    for(let day=0;day<2922;day++){
+    for(let day=0;day<days;day++){
       if(day%7<5){assert.match(appUrls[day%appUrls.length],/^https:\/\//);morning++;}
       if(day%9===0){assert.equal(await page.locator(ids[day%ids.length]).count(),1);recruiter++;}
       if(day%31===0){assert.equal(await page.locator(ids[Math.floor(day/31)%ids.length]).count(),1);launches++;}
       if(day%14===0){assert.equal(await page.locator('#contact').count(),1);contact++;}
     }
-    console.log(JSON.stringify({days:2922,morningAppLaunchIntents:morning,recruiterDeepLinkChecks:recruiter,ownerProjectShareIntents:launches,contactIntents:contact}));
+    console.log(JSON.stringify({days,morningAppLaunchIntents:morning,recruiterDeepLinkChecks:recruiter,ownerProjectShareIntents:launches,contactIntents:contact}));
   }
   for(const a of await page.locator('.project-actions a').all())await target(a,'Project action');
   await page.emulateMedia({media:'print'});
   assert.equal(await launcher.isVisible(),false);
   await page.emulateMedia({media:'screen'});
-  await page.getByRole('link',{name:'Contact ↗'}).click();
+  await page.getByRole('link',{name:'Contact',exact:true}).click();
   assert.equal(new URL(page.url()).hash,'#contact');
   assert.equal(await page.getByRole('link',{name:/Email.*@gmail.com/}).count(),1);
   assert(await noOverflow(),viewport.width+' overflow after actions');
