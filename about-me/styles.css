@@ -27,3 +27,6 @@
 }
 @media screen and (max-width:640px){.campus-preview{min-height:195px}}
 @media print{.project .project-image{display:none}}
+
+/* Public legal links and install status */
+.legal-links{display:inline-block;white-space:normal}.legal-links a{font-size:inherit;text-decoration:underline;text-underline-offset:.16em}#offline-status:empty{display:none}#offline-status{font-size:11px}
